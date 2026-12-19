@@ -90,4 +90,4 @@ Model termodinamika, neraca massa/energi, faktor emisi, dan estimasi biaya (CAPE
 
 ## Lisensi
 
-Proyek ini dirilis di bawah lisensi [MIT](LICENSE).
+Proyek ini dirilis di bawah lisensi [MIT](LICENSE).License.txt
