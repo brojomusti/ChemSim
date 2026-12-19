@@ -1,0 +1,53 @@
+# ==========================================
+# Windows OS Files
+# ==========================================
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# ==========================================
+# Editors & IDEs (VS Code, JetBrains, etc.)
+# ==========================================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*~
+
+# ==========================================
+# Environment & Secrets (API Keys)
+# ==========================================
+.env
+.env.local
+.env.*.local
+
+# ==========================================
+# Logs, Cache & Temporary Files
+# ==========================================
+*.log
+*.tmp
+*.bak
+*.old
+.cache/
+
+# ==========================================
+# Optional: Local Export / Test Outputs
+# (Hapus tanda # jika tidak ingin hasil ekspor ikut ter-commit)
+# ==========================================
+# WebHYSYS_*.xlsx
+# WebHYSYS_*.json
+# PFD_*.png
+# PFD_*.svg
