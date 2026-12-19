@@ -1,4 +1,4 @@
-# Web-HYSYS AI — Process, GHG, NEK & TEA Simulator
+# Chemsim — Process, GHG, NEK & TEA Simulator
 
 ![HTML5](https://img.shields.io/badge/HTML5-Single--File-E34F26?logo=html5&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-CDN-38B2AC?logo=tailwind-css&logoColor=white)
@@ -6,7 +6,7 @@
 ![ISO 14064-1](https://img.shields.io/badge/GHG-ISO_14064--1-10B981)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 
-**Web-HYSYS AI** adalah simulator proses teknik kimia, energi, dan lingkungan berbasis browser (*single-file, client-side*). Dirancang untuk berjalan langsung tanpa instalasi maupun backend server, aplikasi ini menggabungkan pemodelan **Process Flow Diagram (PFD)** interaktif, **GHG Inventory (ISO 14064-1)**, valuasi **Nilai Ekonomi Karbon (NEK / SPE-GRK)**, serta **Techno-Economic Analysis (TEA)** dalam satu antarmuka terpadu.
+**Chemsim ** adalah simulator proses teknik kimia, energi, dan lingkungan berbasis browser (*single-file, client-side*). Dirancang untuk berjalan langsung tanpa instalasi maupun backend server, aplikasi ini menggabungkan pemodelan **Process Flow Diagram (PFD)** interaktif, **GHG Inventory (ISO 14064-1)**, valuasi **Nilai Ekonomi Karbon (NEK / SPE-GRK)**, serta **Techno-Economic Analysis (TEA)** dalam satu antarmuka terpadu.
 
 ---
 
